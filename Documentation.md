@@ -26,9 +26,9 @@ BODY
 
 ***
 
-## **There are three types of .len files:**
+## **There are three types of .len files**
 
-**Program** files are utilized by the SYSTEM implant for long-term modification and improvement, and over a period of approximately three months are integrated into the overall psyche. Program files can utilize two specialized mixins: `LenOS-CONSCIOUS` and `LenOS-UNCONSCIOUS,` to affect the conscious and unconscious mind's decision making respectively.
+**Program** files are utilized by the SYSTEM implant for long-term modification and improvement, and over a period of approximately three months are integrated into the overall psyche. Program files can utilize two specialized mixins: `LenOS-CONSCIOUS` and `LenOS-UNCONSCIOUS` to affect the conscious and unconscious mind's decision making respectively.  
 Example:
 ```
 mixin LenOS-SYSTEM
@@ -40,7 +40,7 @@ BODY
 }
 ```
 
-**Package** files are used by the INTERFACE implant for more extreme short-term modifications, such as forcing completion of a specified task, playing a character, or implementing temporary restrictions.
+**Package** files are used by the INTERFACE implant for more extreme short-term modifications, such as forcing completion of a specified task, playing a character, or implementing temporary restrictions.  
 Example:
 ```
 mixin LenOS-INTERFACE
