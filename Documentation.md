@@ -53,7 +53,7 @@ BODY
 ```
 
 
-**Headspace** files modify the current headspace/emotional state and follow a strict format. They are exclusively used on the INTERFACE device, and are always the first file in the registry. Files can be inputted manually or via the Headspace Manager.\
+**Headspace** files modify the current headspace/emotional state and follow a strict format. They are exclusively used on the INTERFACE device, and are always the first file in the registry. Files can be inputted either manually or via the Headspace Manager.\
 Example:
 ```
 mixin LenOS-INTERFACE
