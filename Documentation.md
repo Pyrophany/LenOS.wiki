@@ -11,8 +11,7 @@ LenOS is an object-oriented system, intended for emotional regulation, personal 
 ***
 
 **LenOS utilizes two filetypes to affect the mind:**  
-- .trm files are temporary commands from the terminal, cleared upon each next write. Largely implemented as embedded triggers.  
-.trm files follow the following format: `USER@LenOS:~$ [COMMAND] [ARGUMENTS]`
+- .trm files are temporary commands from the terminal, cleared upon each next write. Largely implemented as embedded triggers. .trm files follow the following format: `USER@LenOS:~$ [COMMAND] [ARGUMENTS]`
 - .len files are the primary vector for emotional, behavioral, and headspace changes. Implemented in a more generalized form, with individual conditioning used as necessary. All .len files follow the following format: all necessary mixins, a type import, and the wrapper, which begins with a name identifier.  
 Example file:
 ```
