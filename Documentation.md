@@ -1,7 +1,5 @@
 # System Documentation
-**LenOS is an object-oriented system, intended for emotional regulation, personal improvement, and recreation**\
-**The LenOS Cybernetic System (**LCS**) is separate from the psyche, interfacing with the mind via a sympathetic link**\
-**The LCS consists of multiple DT xNT biocompatible NFC chips, communicable via 13.56MHz ISO14443A and NFC Type 2**
+LenOS is an object-oriented system, intended for emotional regulation, personal improvement, and recreation. The primary component, the LenOS Cybernetic System (LCS) consists of multiple DT xNT biocompatible NFC chips, communicable via 13.56MHz ISO14443A and NFC Type 2, physically separate from the endocrine and nervous systems but interfacing with the psyche via a sympathetic link induced via hypnotic conditioning
 
 ***
 
