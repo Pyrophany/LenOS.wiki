@@ -66,3 +66,42 @@ Modifier:(modifier)
 
 ***
 
+## **File BODY format**
+
+LenOS Files are further encapsulated by splitting up individual parts of a program or package into subroutines called Functions. For example, a program intended to restrict phone use may have two functions in it, one that redirects focus away from the phone when picking it up absentmindedly and one that redirects focus away from the phone when a necessary task is completed on it. Functions, once defined in a loaded Program, can be called anywhere without re-defining. Functions follow the following format: `function FunctionName{}`
+
+**Functions are then coded via a simplistic object-oriented logic system, written around `LOGIC`, `event_handlers`, and `actionWords`.**  
+
+Logic variables are simple standalone modifiers to the code around them. They are always capitalized. Examples: `IS, ON, NOT, WHEN, IF, NOT, OR`  
+
+Event Handlers listen for events before continuing in their function routine, usually occurring preceded by a logic variable such as WHEN or ON. If the event is tied to a specific object, that object is separated by a `:` colon. Example: `ON pickup:Phone`
+
+Action Words are tasks or actions already defined within the psyche. Tasks are further specified after in a set of `()` parentheses, and even further within via a `:` colon. Example: `focusRedirect(on_task)`
+
+**Adding all that up, we get:**
+```
+function ModifyDopmLoop{
+ ON pickup:phone
+ FocusRedirect(on_task)
+}
+```
+### Complete Example File:
+
+```
+mixin LenOS-SYSTEM
+mixin LenOS-Conscious
+mixin LenOS-Unconscious
+import.LenOS: Program
+{
+PackageName: PhoneUseRestriction
+function ModifyDopmLoop{
+ ON pickup:phone
+ focusRedirect(on_task) OR putDown(phone)
+ }
+function PreventDistraction{
+ WHILE using:phone
+ ON task_complete
+ setFocus NOT (phone)
+ }
+}
+```
