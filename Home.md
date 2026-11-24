@@ -1,5 +1,7 @@
 ## Hypnotic Principles
-This project has its roots in Ericksonian hypnotic principles, taking the idea of personalized hypnotic suggestion to its extreme. Part of the efficacy 
-
+This project has its roots in Ericksonian hypnotic principles, taking the idea of personalized hypnotic suggestion to its extreme. By integrating a hypnotic suggestion within my body (even if in the form of charge states on transistors), the belief that the suggestion is "part of me" is strengthened. The sympathetic link is further strengthened by the framing of a separate system interfacing with the psyche via a "sympathetic" link (sympathetic taken from the idea of sympathetic magic, i.e. changing a small thing to change something larger) and the viewing of the devices as a collective "cybernetic system" (which I suppose would simply be true, as it is an inorganic system affecting the mind, which gives feedback manually via NFC). Utilizing NFC as the read/write protocol, this allows for a strong, continually writable, easily accessible way to affect the mind via hypnotic and post-hypnotic suggestion.
 
 ## Methodology
+Initial Credit: The idea for an implanted hypnotic terminal came from a post on Reddit which I'm unable to find, but the original premise was going off just placebo to set them into a "focus" mode.   
+Implantation: Performed by Brian Decker in NYC. Dangerous Things xNT installed in lp0, other implants installed at later date.
+Initial Response: Post-install, enough belief had been instilled in the parts of LenOS that had already been made
